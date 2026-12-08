@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="그로브테이블 — 자연의 신선함을 매일의 식탁으로"
+    />
+    <title>GROVE TABLE | 신선한 식재료 쇼핑몰</title>
+    <link rel="stylesheet" href="assets/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="modulepreload" href="src/products.js" />
+    <link rel="modulepreload" href="src/catalog.js" />
+    <link rel="modulepreload" href="src/store.js" />
+    <link rel="modulepreload" href="src/pages.js" />
+    <link rel="modulepreload" href="src/components.js" />
+  </head>
+  <body>
+    <a class="skip" href="#main" id="skip-main">본문 바로가기</a>
+    <header id="header"></header>
+    <main id="main" tabindex="-1"></main>
+    <footer id="footer"></footer>
+    <div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <div
+      id="a11y-status"
+      class="visually-hidden"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+    ></div>
+    <dialog id="panel" aria-labelledby="panel-title"></dialog>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
